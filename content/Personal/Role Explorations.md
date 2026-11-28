@@ -1,10 +1,12 @@
 ---
 title: "Role Explorations & Vocational Experiments"
-date: 2026-11-21
-updated: 2026-11-21
+date: 2026-11-28
+updated: 2026-11-28
 tags:
-  - reflection
-  - note
+  - career
+  - skills
+  - experiments
+  - vocational
 publish_external: false
 roles_count: 11
 skills_count: 11

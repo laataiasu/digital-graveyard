@@ -1,10 +1,12 @@
 ---
 title: "Anti-Vision & Inversion Guardrails"
-date: 2026-11-21
-updated: 2026-11-21
+date: 2026-11-28
+updated: 2026-11-28
 tags:
-  - reflection
-  - essay
+  - manifesto
+  - life-os
+  - anti-vision
+  - inversion
 publish_external: false
 total_guardrails: 41
 active_guardrails: 41
@@ -19,7 +21,7 @@ active_guardrails: 41
 ## 📊 Summary Metrics
 - **Total Guardrails**: 41
 - **Active Constraints**: 41
-- **Last Synchronized**: 2026-11-21
+- **Last Synchronized**: 2026-11-28
 
 ---
 
