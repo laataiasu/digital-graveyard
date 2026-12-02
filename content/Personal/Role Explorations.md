@@ -1,7 +1,7 @@
 ---
 title: "Role Explorations & Vocational Experiments"
-date: 2026-11-28
-updated: 2026-11-28
+date: 2026-12-02
+updated: 2026-12-02
 tags:
   - career
   - skills
